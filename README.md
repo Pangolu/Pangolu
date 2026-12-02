@@ -1,7 +1,7 @@
 # 👋 ¡Hola, soy Lluís, también conocido como Pangolu!👋
 
 ### 🚀 Sobre mí
-- 🔭 Actualmente estudiando Desarrollo de Aplicaciones Web y Bellas Artes.
+- 🔭 Técnico superior en Desarrollo de Aplicaciones Web y Graduado en Diseño y Creación Digitales.
 - ⚡ Aprendiendo cada día...
 - 🎨 Objetivo: compaginar el mundo del arte con el mundo de la programación.
 - 🌱 Un dato random: ¡colecciono plantas carnívoras!
